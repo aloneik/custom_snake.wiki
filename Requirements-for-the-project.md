@@ -11,69 +11,68 @@
   * Difficulty level: 1 - 3 
   * Snakes colors
 
-### 2.2 Game-mechanics  
-    (Parameter values can and will be changed to make more comfortable game-play)
-    1. Game objects: 
-        * Snake/Snakes
-        * Food:
-            1. Neutral (White)
-            2. Aggressive (Red)
-            3. Valuable (Color similar to snake's color)
-    2. Interactions:
-        * Snake with food:
-            1. With neutral: +5 score points
-            2. With aggressive: -30 score points
-            3. With valuable: +30 score points
-            4. With enemy's food (for two players): -5 score points
-        * Snake with enemy snake:
-            No interaction
-        * With game field borders:
-            1. On difficulty level 1: passage through the wall (and appear on the opposite side)
-            2. On difficulty level 2: clockwise 90 degrees turn
-            3. On difficulty level 3: clockwise or counterclockwise (random choice) 90 degrees turn
-    3. Game-play
-        * One player (Green color for snake)
-            1. Difficulty level 1
-                * Start with 300 score points
-                * шарики появляются в количестве 10 шт одновременно (2 красных, 1 зеленый, 7 белых )
-                * После съедения зеленого рандомно зеленеет шарик  на экране
-                * После съедения 5 шариков (независимо какого цвета) появляются еще 5 шариков (2 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-            ii. Сложность 2
-                1. На входе Очков 200
-                2. шарики появляются в количестве 15 шт одновременно (5 красных, 1 зеленый, 9 белых )
-                3. После съедения зеленого рандомно зеленеет шарик  на экране
-                4. После съедения 7 шариков (независимо какого цвета) появляются еще 7 шариков (3 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-            iii. Сложность 3
-                1. На входе Очков 100
-                2. шарики появляются в количестве 20 шт одновременно (8 красных, 1 зеленый, 11 белых )
-                3. После съедения зеленого рандомно зеленеет шарик  на экране
-                4. После съедения 10 шариков (независимо какого цвета) появляются еще 10 шариков (5 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-        b. Два Игрока
-            i. Сложность 1
-                1. На входе  у каждого Очков 300
-                2. шарики появляются в количестве 15 шт одновременно (3 красных,  По 1 шарику каждого игрока , 10 белых )
-                3. После съедения игроком шарика своего цвета,  рандомный шарик  на экране становится цветом этого игрока
-                4. После съедения 6 шариков (независимо какого цвета) появляются еще 6 шариков (3 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-            ii. Сложность 2
-                1. На входе  у каждого Очков 200
-                2. шарики появляются в количестве 20 шт одновременно (5 красных,  По 1 шарику каждого игрока , 13 белых )
-                3. После съедения игроком шарика своего цвета,  рандомный шарик  на экране становится цветом этого игрока
-                4. После съедения 8 шариков (независимо какого цвета) появляются еще 8 шариков (4 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-            iii. Сложность 3 
-                1. На входе  у каждого Очков 300
-                2. шарики появляются в количестве 30 шт одновременно (10 красных,  По 1 шарику каждого игрока , 10 белых )
-                3. После съедения игроком шарика своего цвета,  рандомный шарик  на экране становится цветом этого игрока
-                4. После съедения 10 шариков (независимо какого цвета) появляются еще 6 шариков (6 из которых красные)
-                5. Проигрыш если достиг 0;
-                6. Победа 1000 очков
-    4. Выход из игры  и на главное меню на усмотрение 
+### 2.2 Game-mechanics
+  1. Game objects: 
+     * Snake/Snakes
+     * Food:
+        1. Neutral (White)
+        2. Aggressive (Red)
+        3. Valuable (Color similar to snake's color)
+  2. Interactions:
+     * Snake with food:
+        1. With neutral: +5 score points
+        2. With aggressive: -30 score points
+        3. With valuable: +30 score points
+        4. With enemy's food (for two players): -5 score points
+    * Snake with enemy snake:
+        No interaction
+    * With game field borders:
+        1. On difficulty level 1: passage through the wall (and appear on the opposite side)
+        2. On difficulty level 2: clockwise 90 degrees turn
+        3. On difficulty level 3: clockwise or counterclockwise (random choice) 90 degrees turn
+  3. Game-play
+      1. One player (Green color for snake)
+          1. Difficulty level 1
+              * Start with 300 score points
+              * Food appears in the amount of 10 pieces at a time (2 aggressive, 1 valuable, 7 neutral )
+              * After eating valuable food, random food becomes valuable
+              * After eating 5 food objects (type doesn't matter) appear 5 additional food objects (two of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+          2. Difficulty level 2
+             * Start with 200 score points
+             * Food appears in the amount of 15 pieces at a time (5 aggressive, 1 valuable, 9 neutral )
+             * After eating valuable food, random food becomes valuable
+             * After eating 7 food objects (type doesn't matter) appear 7 additional food objects (three of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+          3. Difficulty level 3
+             * Start with 100 score points
+             * Food appears in the amount of 20 pieces at a time (8 aggressive, 1 valuable, 11 neutral )
+             * After eating valuable food, random food becomes valuable
+             * After eating 10 food objects (type doesn't matter) appear 10 additional food objects (five of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+      2. Two players
+          1. Difficulty level 1
+             * Start with 100 score points for both players
+             * Food appears in the amount of 15 pieces at a time (3 aggressive, 1 valuable for every player, 10 neutral )
+             * After player eats his valuable food, random food becomes valuable
+             * After eating 6 food objects (type doesn't matter) appear 6 additional food objects (three of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+          2. Difficulty level 2
+             * Start with 200 score points for both players
+             * Food appears in the amount of 20 pieces at a time (5 aggressive, 1 valuable for every player, 13 neutral )
+             * After player eats his valuable food, random food becomes valuable
+             * After eating 8 food objects (type doesn't matter) appear 8 additional food objects (four of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+          3. Difficulty level 3 
+             * Start with 300 score points for both players
+             * Food appears in the amount of 30 pieces at a time (10 aggressive, 1 valuable for every player, 10 neutral )
+             * After player eats his valuable food, random food becomes valuable
+             * After eating 10 food objects (type doesn't matter) appear 6 additional food objects (four of it is aggressive)
+             * Lose if score becomes 0 points
+             * Win if score becomes 1000 points
+  4. Exit or exit to main menu
